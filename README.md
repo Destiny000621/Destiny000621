@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @Destiny000621
-- 👀 I’m interested in Machine Learning, especially in Reinforcement Learning.
-- 🌱 I’m an incoming PhD student at UT Austin.
-- 🤖 Recently focus on Data-driven Reinforcement Learning.
+- 👀 I’m interested in Reinforcement Learning.
+- 🌱 I’m a first-year PhD student at UT Austin.
+- 🤖 Recently focused on Reinforcement Learning for robotics.
 
 <!---
 Destiny000621/Destiny000621 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
