@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Destiny000621
-- 👀 I’m interested in Reinforcement Learning.
-- 🌱 I’m a first-year PhD student at UT Austin.
+- 👀 I’m interested in Reinforcement Learning and robot foundation models.
+- 🌱 I’m a second-year PhD student at UT Austin.
 - 🤖 Recently focused on Reinforcement Learning for robotics.
 
 <!---
